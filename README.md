@@ -52,21 +52,21 @@ http://127.0.0.1:5000
 
 ## REPL Command Examples 
 
-Creating Objects
-A = Point(1,2)
-B = Point(5,4)
-L = Line(A,B)
-C = Circle(A,3)
-R = Rectangle(A,B)
+- Creating Objects:
+  - A = Point(1,2)
+  - B = Point(5,4)
+  - L = Line(A,B)
+  - C = Circle(A,3)
+  - R = Rectangle(A,B)
 
-##Performing Operations
+## Performing Operations
 
-A.distance(B)
-L.length()
-C.area()
-C.circumference()
-R.area()
-R.perimeter()
+- A.distance(B)
+- L.length()
+- C.area()
+- C.circumference()
+- R.area()
+- R.perimeter()
 
 ## Screenshots
 
