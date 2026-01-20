@@ -45,15 +45,13 @@ with a terminal-like user interface.
 Install Flask using pip:
 ```bash
 pip install flask
-
-
-
 python app.py
 ```
 
 http://127.0.0.1:5000
 
-## REPL Command Examples
+## REPL Command Examples 
+
 Creating Objects
 A = Point(1,2)
 B = Point(5,4)
@@ -62,6 +60,7 @@ C = Circle(A,3)
 R = Rectangle(A,B)
 
 ##Performing Operations
+
 A.distance(B)
 L.length()
 C.area()
@@ -70,6 +69,7 @@ R.area()
 R.perimeter()
 
 ##Screenshots
+
 <img width="726" height="564" alt="image" src="https://github.com/user-attachments/assets/1a72ed60-4a35-46f0-8bcc-87a24d520551" />
 <img width="747" height="561" alt="image" src="https://github.com/user-attachments/assets/783d5e03-85fe-434f-8b05-bbdeb24021f4" />
 <img width="717" height="571" alt="image" src="https://github.com/user-attachments/assets/f31db16f-5013-4a3b-bbd5-b133eb969fc0" />
@@ -79,7 +79,7 @@ R.perimeter()
 
 
 
-##High-Level Design
+###High-Level Design
 
 The application follows a layered architecture:
 
@@ -91,7 +91,7 @@ Contains logic for distance, area, and perimeter calculations
 
 Avoids using built-in math libraries
 
-##2. REPL Engine
+###2. REPL Engine
 
 Reads user commands as strings
 
@@ -103,7 +103,7 @@ Stores objects in a shared dictionary
 
 Does not use eval for safety
 
-##3. Web Layer
+###3. Web Layer
 
 Flask handles HTTP requests
 
@@ -114,7 +114,8 @@ Backend executes the command and returns the result
 Output is displayed in a terminal-like UI
 
 ###Assumptions and Known Issues
-##Assumptions
+
+###Assumptions
 
 Commands follow a fixed grammar
 
@@ -126,7 +127,7 @@ One command is executed at a time
 
 This is not a full Python interpreter
 
-##Known Issues
+###Known Issues
 
 No support for arbitrary Python syntax
 
@@ -136,7 +137,7 @@ No graphical visualization of shapes
 
 Data is stored in memory and resets on restart
 
-##Challenges Faced
+###Challenges Faced
 
 Designing a safe REPL without using eval
 
@@ -148,7 +149,7 @@ Converting a terminal-based REPL into a web-based application
 
 Aligning and centering the UI using CSS
 
-##Additional Notes
+###Additional Notes
 
 The REPL-based design mimics real programming tools
 
