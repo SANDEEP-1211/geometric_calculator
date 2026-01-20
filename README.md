@@ -33,19 +33,7 @@ with a terminal-like user interface.
 - Command history and error handling
 - Clean and centered user interface
 
-## Project Structure
 
-geometric_calculator/
-│
-├── app.py # Flask web server
-├── geometry.py # Geometry logic + REPL engine
-├── README.md
-│
-├── templates/
-│ └── index.html # Web REPL UI
-│
-└── static/
-└── style.css # UI styling
 
 ## Build, Setup, and Run Instructions
 
