@@ -70,17 +70,19 @@ http://127.0.0.1:5000
 
 ## Screenshots
 
-<img width="726" height="564" alt="image" src="https://github.com/user-attachments/assets/1a72ed60-4a35-46f0-8bcc-87a24d520551" />  
+<img width="699" height="542" alt="Circle" src="https://github.com/user-attachments/assets/40e9915a-673a-4695-a21d-f417d34c69d4" />
 
-<img width="747" height="561" alt="image" src="https://github.com/user-attachments/assets/783d5e03-85fe-434f-8b05-bbdeb24021f4" />
+<img width="697" height="548" alt="circumference" src="https://github.com/user-attachments/assets/0df6f3b3-e2a7-4e28-971c-d9ec0e941984" />
 
-<img width="717" height="571" alt="image" src="https://github.com/user-attachments/assets/f31db16f-5013-4a3b-bbd5-b133eb969fc0" />
+<img width="699" height="536" alt="home page" src="https://github.com/user-attachments/assets/c40afa02-baf7-4d10-b5dd-cbf6dd293ede" />
 
-<img width="728" height="557" alt="image" src="https://github.com/user-attachments/assets/62150e13-38a9-4f2d-8ca2-8cb37ed0dcbf" />
+<img width="696" height="557" alt="Line" src="https://github.com/user-attachments/assets/0c78c5fe-8e9c-4500-ac59-b0fe6bc8f4a2" />
 
-<img width="774" height="581" alt="image" src="https://github.com/user-attachments/assets/ed89fc39-d7a4-4e95-9b76-7e9d7a7d2b70" />
+<img width="698" height="564" alt="Point" src="https://github.com/user-attachments/assets/9891bb9f-b488-4273-9408-6c7124d75fb4" />
 
-<img width="765" height="593" alt="image" src="https://github.com/user-attachments/assets/32d26393-eab6-4824-ba3c-afae4b0f3f21" />
+<img width="697" height="546" alt="Rectangle area" src="https://github.com/user-attachments/assets/c1522518-be74-4571-925a-03ae6ce95e2b" />
+
+<img width="703" height="546" alt="Rectangle perimeter" src="https://github.com/user-attachments/assets/7ab678ed-8a51-4086-9f7c-32bfb5846222" />
 
 
 ### High-Level Design
